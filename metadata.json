@@ -1,0 +1,8 @@
+{
+  "name": "FirstAid Triage AI",
+  "description": "Emergency medical triage assistant providing immediate first aid steps and severity assessment based on injury descriptions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
